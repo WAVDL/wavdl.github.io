@@ -1,5 +1,5 @@
 {
-    "lastUpdatedTime": "2026-12-04 18:49:26.969447",
+    "lastUpdatedTime": "2026-12-05 18:40:43.749136",
     "ranks": [
         {
             "division": "Division I",
@@ -8,14 +8,14 @@
             "rank": "Diamond III"
         },
         {
-            "division": "Division I",
-            "mmr": 1436,
+            "division": "Division IV",
+            "mmr": 1435,
             "playlist": "2v2 Doubles",
-            "rank": "Grand Champion I"
+            "rank": "Champion III"
         },
         {
-            "division": "Division IV",
-            "mmr": 1287,
+            "division": "Division III",
+            "mmr": 1268,
             "playlist": "3v3 Standard",
             "rank": "Champion II"
         }
