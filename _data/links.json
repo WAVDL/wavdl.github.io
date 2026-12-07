@@ -1,6 +1,11 @@
 {
     "recent": [
         {
+            "title": "Space Data Centers Don't Work \u2013 Quantum AI Makes It Worse",
+            "description": "",
+            "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"
+        },
+        {
             "title": "Human Mathematicians Can\u2019t Understand the AI Proof of the Riemann Hypothesis",
             "description": "",
             "url": "https://futurism.com/artificial-intelligence/human-mathematicians-cant-understand-ai-riemann?fbclid=Iwb21leAV4-BxjbGNrBXj31WV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEffqywY_YQszNG2daYUFpEoG909SIt7-tIIHRydfuban27tWiwFcgQELnA9Zc_aem_MnzScbvtXtFly0WVIJywNA"
@@ -69,12 +74,7 @@
             "title": "recordsofenemysurveillance.com",
             "description": "",
             "url": "https://recordsofenemysurveillance.com/"
-        },
-        {
-            "title": "Meta Failed to Catch Hundreds of AI Child Abuse Ads. Some Included Images of Real Kids | WIRED",
-            "description": "",
-            "url": "https://www.wired.com/story/meta-failed-to-catch-hundreds-of-ai-child-abuse-ads-some-included-images-of-real-kids/"
         }
     ],
-    "lastUpdatedTime": "2026-12-06 18:36:16.822081"
+    "lastUpdatedTime": "2026-12-07 23:40:49.544939"
 }
