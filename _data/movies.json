@@ -1,6 +1,12 @@
 {
     "watched": [
         {
+            "title": "Sicario, 2015 - \u2605\u2605\u2605",
+            "image": "https://a.ltrbxd.com/resized/film-poster/1/9/7/6/2/8/197628-sicario-0-600-0-900-crop.jpg?v=06d4163bb2",
+            "review": "Solid, but a bit underwhelming. Heavy in tropes",
+            "link": "https://letterboxd.com/wavdl/film/sicario-2015/"
+        },
+        {
             "title": "Star Wars: Episode I \u2013 The Phantom Menace, 1999 - \u2605\u2605\u2605\u00bd",
             "image": "https://a.ltrbxd.com/resized/film-poster/5/0/7/1/1/50711-star-wars-episode-i-the-phantom-menace-0-600-0-900-crop.jpg?v=cdb8caab10",
             "review": "I love the prequels!!",
@@ -83,13 +89,7 @@
             "image": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/8/0/8/1196808-minions-monsters-2026-0-600-0-900-crop.jpg?v=8ff282e996",
             "review": "Little yellow dudes rock",
             "link": "https://letterboxd.com/wavdl/film/minions-monsters-2026/"
-        },
-        {
-            "title": "The Big Short, 2015 - \u2605\u2605\u2605\u00bd",
-            "image": "https://a.ltrbxd.com/resized/film-poster/2/4/6/0/1/3/246013-the-big-short-0-600-0-900-crop.jpg?v=53fc881989",
-            "review": "Dudes don't rock",
-            "link": "https://letterboxd.com/wavdl/film/the-big-short/"
         }
     ],
-    "lastUpdatedTime": "2026-12-10 00:40:02.581524"
+    "lastUpdatedTime": "2026-12-11 03:06:55.654991"
 }
