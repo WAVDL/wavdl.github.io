@@ -1,6 +1,12 @@
 {
     "watched": [
         {
+            "title": "Normal, 2025 - \u2605\u2605\u2605",
+            "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/4/9/7/5/1124975-normal-2025-0-600-0-900-crop.jpg?v=2ba947c8d9",
+            "review": "Dudes rock",
+            "link": "https://letterboxd.com/wavdl/film/normal-2025/"
+        },
+        {
             "title": "Sicario, 2015 - \u2605\u2605\u2605",
             "image": "https://a.ltrbxd.com/resized/film-poster/1/9/7/6/2/8/197628-sicario-0-600-0-900-crop.jpg?v=06d4163bb2",
             "review": "Solid, but a bit underwhelming. Heavy in tropes",
@@ -83,13 +89,7 @@
             "image": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/7/1/7/1302717-untitled-resident-evil-reboot-0-600-0-900-crop.jpg?v=a688bf1bc7",
             "review": "Dudes rock",
             "link": "https://letterboxd.com/wavdl/film/resident-evil-2026/"
-        },
-        {
-            "title": "Minions & Monsters, 2026 - \u2605\u2605\u2605\u00bd",
-            "image": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/8/0/8/1196808-minions-monsters-2026-0-600-0-900-crop.jpg?v=8ff282e996",
-            "review": "Little yellow dudes rock",
-            "link": "https://letterboxd.com/wavdl/film/minions-monsters-2026/"
         }
     ],
-    "lastUpdatedTime": "2026-12-13 01:52:46.998847"
+    "lastUpdatedTime": "2026-12-14 01:38:09.736864"
 }
