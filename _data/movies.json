@@ -1,6 +1,12 @@
 {
     "watched": [
         {
+            "title": "Dune, 1984 - \u2605\u2605\u00bd",
+            "image": "https://a.ltrbxd.com/resized/sm/upload/e9/3l/l6/pt/dune-0-600-0-900-crop.jpg?v=a79bf8b4f6",
+            "review": "That was wild",
+            "link": "https://letterboxd.com/wavdl/film/dune/"
+        },
+        {
             "title": "Normal, 2025 - \u2605\u2605\u2605",
             "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/4/9/7/5/1124975-normal-2025-0-600-0-900-crop.jpg?v=2ba947c8d9",
             "review": "Dudes rock",
@@ -53,13 +59,7 @@
             "image": "https://a.ltrbxd.com/resized/film-poster/2/7/0/6/2706-star-wars-0-600-0-900-crop.jpg?v=f1f1271bf5",
             "review": "Watched on Thursday November 19, 2026.",
             "link": "https://letterboxd.com/wavdl/film/star-wars/"
-        },
-        {
-            "title": "Dune: Part Two, 2024 - \u2605\u2605\u2605\u2605\u2605",
-            "image": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
-            "review": "Dudes rock!!",
-            "link": "https://letterboxd.com/wavdl/film/dune-part-two/"
         }
     ],
-    "lastUpdatedTime": "2026-12-19 15:24:06.004355"
+    "lastUpdatedTime": "2026-12-20 15:35:39.774091"
 }
