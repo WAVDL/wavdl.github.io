@@ -1,23 +1,4 @@
 {
-    "lastUpdatedTime": "2026-12-23 17:05:11.523015",
-    "ranks": [
-        {
-            "division": "Division III",
-            "mmr": 912,
-            "playlist": "1v1 Duel",
-            "rank": "Diamond II"
-        },
-        {
-            "division": "Division III",
-            "mmr": 1394,
-            "playlist": "2v2 Doubles",
-            "rank": "Champion III"
-        },
-        {
-            "division": "Division III",
-            "mmr": 1258,
-            "playlist": "3v3 Standard",
-            "rank": "Champion II"
-        }
-    ]
+    "lastUpdatedTime": "2026-12-24 17:05:44.119722",
+    "ranks": []
 }
